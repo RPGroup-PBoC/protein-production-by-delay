@@ -1,6 +1,6 @@
 # Protein Production by Delay
 
-Welcome! This is the GitHub Repository for the protein production by delay project. It is impertative that that the code and analysis completed under this project are easy to find and reproduce. Therefore, code and simulations are presented as annotated Jupyter notebooks.
+Welcome! This is the GitHub Repository for the protein production by delay project. It is imperative that this project's code and data analysis is accessible and reproducible. Therefore,  all work is presented as annotated Jupyter notebooks. All simulations use a seed of "2026". 
 
 ## Installation
 
